@@ -56,19 +56,19 @@ The source data file is intentionally excluded from this repo, as the underlying
 ## Key Visualizations
 
 ### Two Paths to Conversion, by Channel
-![Path mix by channel](charts/Two_Paths_to_Conversion__by_Channel.png)
+![Path mix by channel](charts/Two_Paths_to_Conversion_by_Channel.png)
 
 ### Two Paths to Conversion, by Device
-![Path mix by device](charts/Two_Paths_to_Conversion__by_Device.png)
+![Path mix by device](charts/Two_Paths_to_Conversion_by_Device.png)
 
 ### Two Paths to Conversion, by User Type
-![Path mix by user type](charts/Two_Paths_to_Conversion__by_User_Type.png)
+![Path mix by user type](charts/Two_Paths_to_Conversion_by_User_Type.png)
 
 ### Display vs. Organic Search vs. Paid Social
-![Display comparison](charts/Display_vs__Organic_Search_vs__Paid_Social_path_mix.png)
+![Display comparison](charts/Display_vs_Organic_Search_vs_Paid_Social_path_mix.png)
 
 ### Display's Conversion Gap: New vs. Returning Users
-![Display conversion gap](charts/Conversion_rate_by_Channel_vs__User_Type.png)
+![Display conversion gap](charts/Conversion_rate_by_Channel_vs_User_Type.png)
 
 ## Key Findings
 
