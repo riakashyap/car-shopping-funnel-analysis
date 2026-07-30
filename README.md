@@ -68,7 +68,7 @@ The source data file is intentionally excluded from this repo, as the underlying
 ![Display comparison](charts/Display_vs_Organic_Search_vs_Paid_Social_path_mix.png)
 
 ### Display's Conversion Gap: New vs. Returning Users
-![Display conversion gap](charts/Conversion_rate_by_Channel_vs_User_type.png.png)
+![Display conversion gap](charts/Conversion_rate_by_Channel_vs_User_type.png)
 
 ## Key Findings
 
